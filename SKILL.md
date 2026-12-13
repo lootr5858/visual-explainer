@@ -34,7 +34,7 @@ Each concept is a principle, then the reason it holds.
 
 - **Sufficiency:** a reader can answer the figure's question from the figure alone and trace every value to its source. Add whatever is missing.
 - **Necessity:** each element, if removed, would leave the question unanswerable or a value untraceable. Remove every element that fails.
-- **Cold reader** (pages and key figures): give a fresh `sonnet` subagent only the figure's screenshot and code, ask what it shows plus 3 questions with gold answers, and redraw what it misses. For an animated figure, give screenshots of the frames that carry its point: the opening frame, the frame where the key relationship shows (such as the delay between two parts), and the final state.
+- **Cold reader** (pages and key figures): give a fresh `sonnet` subagent only the figure's screenshot and code, ask what it shows plus 3 questions with gold answers, and redraw what it misses. A cold reader cannot tell a coined label from a source term on its own, so also give it the source's terms and ask which labels are not among them. For an animated figure, give screenshots of the frames that carry its point: the opening frame, the frame where the key relationship shows (such as the delay between two parts), and the final state.
 - **Legibility:** labels in the reader's language; text at least 12px, 11px only for secondary labels; the figure fits 680px or scrolls sideways.
 
 ## Contrasts

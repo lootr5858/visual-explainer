@@ -1,6 +1,6 @@
 ---
 name: visual-explainer
-description: "Visual explanations: figures, diagrams, animations, and explainer pages that a reader understands on first read, with every needed detail and nothing extra. Use when drawing how a system, process, structure, or change works, when building a brief, review, or report page, or when refining a figure from feedback."
+description: "Design and refine visual explanations in any subject. Use for figures, diagrams, animations and illustrated pages that make relationships clear in one effortless read."
 ---
 
 # Visual explainer
@@ -12,20 +12,20 @@ Goal: **first read**. The reader understands each figure on first look, without 
 Each concept is a principle, then the reason it holds.
 
 1. **One question per figure.** The title states the question or its answer; a second question gets a second figure. A figure that serves several questions gives the eye no place to start.
-2. **Needed detail, all of it.** Draw the real elements the question involves (the actual parts, connections, sizes, and timings) and leave out machinery it does not involve (supporting queues, helpers, bookkeeping). Readers reject the toy version and the cluttered version alike.
+2. **Needed detail, all of it.** Draw the real elements the question involves (the actual parts, connections, sizes, and timings) and omit background that cannot change the answer. Readers reject the toy version and the cluttered version alike.
 3. **Source terms and notation.** Use the names, symbols, and number formats of the source and its team (for example its own variable names, its numbering, hex where it writes hex), defined where each first appears. A coined label is one more thing to decode and can collide with an existing meaning.
-4. **Kinds look different.** Give each kind of thing one consistent style, such as things that move dashed and things that act solid, and name the styles in a one-line key. The reader must tell what moves from what does the work.
-5. **Layout follows the flow.** Inputs on the left, the component that uses them on the right, a side input directly above the part it feeds, a producer directly above its consumer. Position then carries the relationship and arrows stay short.
-6. **Motion only for time order.** Animate when the order of events is the point (the steps of a request, writes cycle by cycle); draw static when structure is the point (who feeds whom). Motion spends attention and hides structure.
-7. **Now strong, history readable.** Highlight the current step and keep earlier steps visible at reduced strength, about 65%. The reader needs what just changed and its context.
-8. **Words in their place.** One line of context or reason above the figure, labels on the elements, the key or formula below. Values that describe one arrow sit on its two sides (size on one, destination on the other). A caveat that changes how the figure reads (an inferred value, a disputed fact) sits on the figure beside the element it qualifies; the source line carries only citations. Text beside what it names gets read.
-9. **Concrete values.** Show the actual values of one real case (the indices, sizes, or addresses of one step) alongside the rule. Values make the rule checkable.
+4. **Give the eye a starting point.** Sketch the answer in one line. Place the decisive object, difference or bottleneck where the eye enters. Give it the strongest contrast. Keep context readable and quieter. If everything competes, remove decorative borders and secondary emphasis first.
+5. **Choose the layout by the question.** Show who connects to whom with paths. Show ownership with boundaries. Stack ordered steps vertically when labels need width. Use a timeline for when, aligned alternatives for what changed, and a common scale for how much. Keep causes beside effects. Read each arrow as a sentence. Label it “next”, “sends”, “blocks” or the actual relation if direction alone leaves room for doubt. Use separate conventions for different meanings.
+6. **Choose what stays visible.** Keep both endpoints visible for comparisons. Use motion when a reader needs to follow a changing object or see an intermediate state. Start at the revealing moment. Provide previous, play/pause, next, reset and a position counter. Let the reader inspect a paused frame without remembering the last one.
+7. **Spend visual distinctions sparingly.** Start with position and direct labels. Where similar items get confused, use shape for kind, restrained color for recurring identity, or a labeled outline for state. Give each distinction one meaning across views. Check in grayscale. If another color or shape needs a larger key, first try grouping, alignment or a second focused view.
+8. **Put words where they resolve a question.** Label numbers with their subject and units. Place a short key near unfamiliar shorthand. Mark the prerequisite, capacity or exception beside the outcome it controls. Distinguish a required order from one possible order. Keep citations separate from the reading path.
+9. **Concrete values.** Use source values alongside the rule. Identify invented examples explicitly. Values make the rule checkable.
 10. **Small steps from the last accepted version.** Change only what the feedback names and keep everything the reader already accepted. Redesigns swing between extremes and lose what worked.
 
 ## Steps
 
-1. **Question and source.** Write the figure's question and find its source (code, spec, data, team document). When two sources disagree on a fact, put both versions to the user with what each would change in the figures, and draw the one they choose. Done when every value you plan to show has a source location or an "inferred" mark and every disagreement is settled.
-2. **Plan.** List the elements the question needs and run the necessity check on the list. Several questions become a sequence of figures, each adding one concept to the one before.
+1. **Question and source.** Write the figure's question and find its source (code, spec, data, team document). When two sources disagree on a fact, put both versions to the user with what each would change in the figures, and draw the one they choose. Done when every value you plan to show has a source location or an explicit illustration or inference label and every disagreement is settled.
+2. **Plan.** List the elements the question needs and run the necessity check on the list. For a sequence, sketch one concrete case across the views. Let each result raise the next question. Retain names, relative positions and appearance. Carry the decisive fact into the next view so the reader can keep moving forward.
 3. **Draw.** Use the host's inline visual tool for a figure in a reply; build an artifact or HTML page for a sequence of figures or anything wider than about 680px.
 4. **Check**, then show.
 5. **Refine** from feedback, following concept 10.
@@ -34,19 +34,20 @@ Each concept is a principle, then the reason it holds.
 
 - **Sufficiency:** a reader can answer the figure's question from the figure alone and trace every value to its source. Add whatever is missing.
 - **Necessity:** each element, if removed, would leave the question unanswerable or a value untraceable. Remove every element that fails.
-- **Cold reader** (pages and key figures): give a fresh `sonnet` subagent only the figure's screenshot and code, ask what it shows plus 3 questions with gold answers, and redraw what it misses. A cold reader cannot tell a coined label from a source term on its own, so also give it the source's terms and ask which labels are not among them. For an animated figure, give screenshots of the frames that carry its point: the opening frame, the frame where the key relationship shows (such as the delay between two parts), and the final state.
+- **Cold reader** (pages and key figures). Prepare three questions and verified answers about the claim, its cause and a changed case. Where authorized, give a fresh `sonnet` reviewer the rendered view alone. For motion include opening, decisive and final frames. Withhold the source, code and answers until the reviewer responds. Then compare with the answers, inspect the code and check labels against the source vocabulary. Respect data boundaries. If review is unavailable, report the gap and perform local checks. Repair any missed link. Correct answers alone cannot establish an effortless read.
+- **Continuity.** Follow the same subject through every view in order. Cover the previous view. If the reader must look back, repeat the relevant state locally. If a symbol is ambiguous, label the object before adding a legend. If a decorative panel contains only prose, draw the actual relationship or use plain text.
 - **Legibility:** labels in the reader's language; text at least 12px, 11px only for secondary labels; the figure fits 680px or scrolls sideways.
 
 ## Contrasts
 
-Read [reference/contrasts.md](reference/contrasts.md) before drawing or refining: rejected and accepted versions of the same figure, showing where the balance sits. They illustrate the concepts; build each figure fresh from its own question.
+Read [reference/contrasts.md](reference/contrasts.md) before drawing or refining. Compare the worked alternatives and prior feedback. They illustrate the concepts; build each figure fresh from its own question.
 
 ## Pages
 
 - A brief, review, or record is an explainer: this skill's style replaces the host's default document style and line budget.
-- A page is a sequence of figures in data-flow order, each answering one question; long tables and sources go last in a collapsed drawer.
+- Order figures by what the reader needs next. Show the explanation first, then the full requested record in plain view. Keep essential facts and requested detail accessible without clicks.
 - Keep the page in a folder the host can preview and publish from; some hosts refuse files outside the session's folders.
 
-## Basis
+## Evidence and limits
 
-Anthropic context engineering (right altitude; diverse canonical examples) and skill best practices (high freedom for judgment work); Show and Tell 2025 (instructions plus examples beat either alone); Gentner et al. (comparing cases transfers a principle); Mayer (coherence, signaling, pre-training); Malik et al. 2026 (checking with code plus rendered image). Sources are not bundled; attribution is not independently verified here.
+[Text–picture cues](https://www.sciencedirect.com/science/article/abs/pii/S1747938X15000664) can help readers connect related information. [Proximity alone](https://doi.org/10.1037/edu0000372) does not establish lower mental effort. Treat layout choices as hypotheses to check in the actual rendering.

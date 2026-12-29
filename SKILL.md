@@ -40,7 +40,7 @@ Each concept is a principle, then the reason it holds.
 
 ## Contrasts
 
-Read [reference/contrasts.md](reference/contrasts.md) before drawing or refining. Compare the worked alternatives and prior feedback. They illustrate the concepts; build each figure fresh from its own question.
+Read [reference/contrasts.md](reference/contrasts.md) before drawing or refining. If this skill’s optional `reference/local/` examples exist and the current agent may process them entirely on this device, consult them too. Otherwise use the shared examples alone. Compare the worked alternatives and prior feedback. They illustrate the concepts; build each figure fresh from its own question.
 
 ## Pages
 

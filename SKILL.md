@@ -11,7 +11,7 @@ Goal: **first read**. The reader understands each figure on first look, without 
 
 Each concept is a principle, then the reason it holds.
 
-1. **One question per figure.** The title states the question or its answer; a second question gets a second figure. A figure that serves several questions gives the eye no place to start.
+1. **One question per figure.** Use the question to decide what the figure must explain. Choose the title according to the figure's purpose. A second question gets a second figure. A figure that serves several questions gives the eye no place to start.
 2. **Needed detail, all of it.** Draw the real elements the question involves (the actual parts, connections, sizes, and timings) and omit background that cannot change the answer. Readers reject the toy version and the cluttered version alike.
 3. **Source terms and notation.** Use the names, symbols, and number formats of the source and its team (for example its own variable names, its numbering, hex where it writes hex), defined where each first appears. A coined label is one more thing to decode and can collide with an existing meaning.
 4. **Give the eye a starting point.** Sketch the answer in one line. Place the decisive object, difference or bottleneck where the eye enters. Give it the strongest contrast. Keep context readable and quieter. If everything competes, remove decorative borders and secondary emphasis first.
